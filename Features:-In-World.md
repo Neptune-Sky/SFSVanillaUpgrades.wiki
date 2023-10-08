@@ -1,10 +1,13 @@
 # Changes
 - Timewarp stops when you enter a planet's SoI.
-- New HUD in world view that shows apoapsis, periapsis, eccentricity, and angle of your rocket. This can be toggled between an addition to the vanilla UI and its own floating window.
-![image](https://github.com/Neptune-Sky/VanillaUpgrades/assets/68938422/d0d1240b-cf7f-47ef-a8db-a5c8d94a048d) 
-![image](https://github.com/Neptune-Sky/VanillaUpgrades/assets/68938422/4fb27b6e-6042-44cd-a06e-8f13c3e2325a)
+- Advanced info in world view that shows apoapsis, periapsis, eccentricity, and angle of your rocket. 
 - New window that allows you to view how much time has passed in your world in real time, and how long you've been timewarping for.
 
 ![image](https://github.com/Neptune-Sky/VanillaUpgrades/assets/68938422/ba29f681-8a96-44ce-aca8-9bb9476a3fd8)
 # Keybinds
 ![image](https://github.com/Neptune-Sky/VanillaUpgrades/assets/68938422/f17e0b5b-57e9-4dd1-83f4-01c60891882f)
+# Relevant Configuration Settings
+- Timewarp stopping on entering an SoI can be disabled.
+- Advanced info can be toggled between an addition to the vanilla UI and its own floating window, or hidden entirely. Additionally, a "Horizontal mode" can be enabled for advanced info window mode.
+![image](https://github.com/Neptune-Sky/VanillaUpgrades/assets/68938422/d0d1240b-cf7f-47ef-a8db-a5c8d94a048d) 
+![image](https://github.com/Neptune-Sky/VanillaUpgrades/assets/68938422/4fb27b6e-6042-44cd-a06e-8f13c3e2325a) ![image](https://github.com/Neptune-Sky/VanillaUpgrades/assets/68938422/773f0138-a845-4dbb-a31b-a8e8fb9c1001)
