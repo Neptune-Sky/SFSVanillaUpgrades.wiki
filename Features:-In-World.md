@@ -2,6 +2,7 @@
 - Timewarp stops when you enter a planet's SoI.
 - Advanced info in world view that shows apoapsis, periapsis, eccentricity, and angle of your rocket. 
 - New window that allows you to view how much time has passed in your world in real time, and how long you've been timewarping for.
+
 ![image](https://github.com/Neptune-Sky/VanillaUpgrades/assets/68938422/ba29f681-8a96-44ce-aca8-9bb9476a3fd8)
 - New cheats, you can allow time to be slowed down and even frozen, and also allow physics timewarps up to 25x. Both of these are disabled by default, but toggles can be found under "Cheats" in the config menu.
 # Keybinds
