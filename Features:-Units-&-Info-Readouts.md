@@ -13,3 +13,6 @@ Units listed work similarly to how the game switches from meters to kilometers, 
 ## Velocity
 - Kilometers per Second (km/s): Shown beyond 10,000 m/s
 - Percent speed of light (c): Shown beyond ~1/10 of the speed of light, approx. 2,998 km/s
+
+# Info Readouts
+- Percentage info readouts are made more precise by including more decimal places. This is on by default but can be toggled off.
