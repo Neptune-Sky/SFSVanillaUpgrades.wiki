@@ -5,7 +5,7 @@ Units listed work similarly to how the game switches from meters to kilometers, 
 ### Distance/Height
 - Megameters (Mm): Shown beyond 100,000 km
 - Gigameters (Gm): Shown beyond 100,000 Mm
-- Lightyears (ly): Shown after exceeding 1 lightyear, approx. 9.46 million Gm
+- Lightyears (ly): Shown after exceeding 10 lightyears, approx. 9.46 million Gm
 
 ### Thrust/Mass
 - Kilotonnes (kt): Shown beyond 10,000 t
