@@ -1,4 +1,5 @@
 # Changes
+- Autosave feature, quicksaves can now be set up to automatically be created.
 - Timewarp stops when you enter a planet's SoI.
 - Advanced info in world view that shows apoapsis, periapsis, eccentricity, and angle of your rocket. 
 - New window that allows you to view how much time has passed in your world in real time, and how long you've been timewarping for.
@@ -22,3 +23,4 @@
 ![image](https://github.com/Neptune-Sky/VanillaUpgrades/assets/68938422/4fb27b6e-6042-44cd-a06e-8f13c3e2325a) ![image](https://github.com/Neptune-Sky/VanillaUpgrades/assets/68938422/773f0138-a845-4dbb-a31b-a8e8fb9c1001)
 - Camera movement/zoom restrictions can be individually reverted back to vanilla.
 - Dark debris map icons can be disabled.
+- Autosave timer and the amount to keep at a time can be configured. Set amount allowed to 0 to disable autosave.
