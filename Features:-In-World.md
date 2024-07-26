@@ -6,6 +6,10 @@
 ![image](https://github.com/Neptune-Sky/VanillaUpgrades/assets/68938422/ba29f681-8a96-44ce-aca8-9bb9476a3fd8)
 - New cheats, you can allow time to be slowed down and even frozen, and also allow physics timewarps up to 25x. Both of these are disabled by default, but toggles can be found under "Cheats" in the config menu.
 - Camera restrictions are now greatly extended, you can move the camera much more freely and zoom in much farther.
+- Uncontrollable objects now have darker map icons.
+![image](https://github.com/user-attachments/assets/bef2e363-15cc-4265-8f33-26fb9d9a0dd5)
+- Clear debris menu is now populated with more options for what to remove.
+![image](https://github.com/user-attachments/assets/6408dd80-eb8a-49d4-b41e-6a4ef7ca33ac)
 - Explosion particles/sound effects can be disabled to improve performance.
 # Keybinds
 ![image](https://github.com/Neptune-Sky/VanillaUpgrades/assets/68938422/f17e0b5b-57e9-4dd1-83f4-01c60891882f)
