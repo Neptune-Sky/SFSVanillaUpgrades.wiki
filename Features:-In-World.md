@@ -17,7 +17,8 @@
 - A basic "hover mode" can be toggled to lock your TWR at 1.0.
 - Vanilla bug fix: Throttle fill bar is now actually accurate to the throttle percent you've set.
 # Keybinds
-![image](https://github.com/Neptune-Sky/VanillaUpgrades/assets/68938422/f17e0b5b-57e9-4dd1-83f4-01c60891882f)
+
+![image](https://github.com/user-attachments/assets/929cbb8e-c94c-4e21-a39a-f93af3ea3f41)
 # Relevant Configuration Settings
 - Autosave timer and the amount to keep at a time can be configured. Set amount allowed to 0 to disable autosave.
 - Timewarp stopping on entering an SoI can be disabled.
