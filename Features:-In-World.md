@@ -5,7 +5,7 @@
 - New window that allows you to view how much time has passed in your world in real time, and how long you've been timewarping for.
 
 ![image](https://github.com/Neptune-Sky/VanillaUpgrades/assets/68938422/ba29f681-8a96-44ce-aca8-9bb9476a3fd8)
-- New cheats, you can allow time to be slowed down and even frozen, and also allow physics timewarps up to 25x. Both of these are disabled by default, but toggles can be found under "Cheats" in the config menu.
+- New cheats, you can allow time to be slowed down and even frozen, and also allow physics timewarps up to 25x. Both of these are disabled by default, but toggles can be found under "Misc" in the config menu.
 - Camera restrictions are now greatly extended, you can move the camera much more freely and zoom in much farther.
 - Uncontrollable objects now have darker map icons.
 
@@ -16,6 +16,9 @@
 - Explosion particles/sound effects can be disabled to improve performance.
 - A basic "hover mode" can be toggled to lock your TWR at 1.0.
 - Vanilla bug fix: Throttle fill bar is now actually accurate to the throttle percent you've set.
+
+![image](https://github.com/user-attachments/assets/b6160723-edbe-4221-8afa-7a4c5fb79ec1)
+- Text on Map, Save, Load, and Help buttons is now hidden by default.
 # Keybinds
 
 ![image](https://github.com/user-attachments/assets/929cbb8e-c94c-4e21-a39a-f93af3ea3f41)
@@ -27,3 +30,4 @@
 ![image](https://github.com/Neptune-Sky/VanillaUpgrades/assets/68938422/4fb27b6e-6042-44cd-a06e-8f13c3e2325a) ![image](https://github.com/Neptune-Sky/VanillaUpgrades/assets/68938422/773f0138-a845-4dbb-a31b-a8e8fb9c1001)
 - Camera movement/zoom restrictions can be individually reverted back to vanilla.
 - Dark debris map icons can be disabled.
+- Top left corner panel button text can be unhidden.
