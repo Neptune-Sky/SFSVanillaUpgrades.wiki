@@ -16,9 +16,9 @@
 - Explosion particles/sound effects can be disabled to improve performance.
 - A basic "hover mode" can be toggled to lock your TWR at 1.0.
 - Vanilla bug fix: Throttle fill bar is now actually accurate to the throttle percent you've set.
+- Text on Map, Save, Load, and Help buttons is now hidden by default.
 
 ![image](https://github.com/user-attachments/assets/b6160723-edbe-4221-8afa-7a4c5fb79ec1)
-- Text on Map, Save, Load, and Help buttons is now hidden by default.
 - Timewarp text is now limited to 2 decimals because of Timewarp To giving uneven values.
 # Keybinds
 
