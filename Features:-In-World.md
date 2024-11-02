@@ -19,6 +19,7 @@
 
 ![image](https://github.com/user-attachments/assets/b6160723-edbe-4221-8afa-7a4c5fb79ec1)
 - Text on Map, Save, Load, and Help buttons is now hidden by default.
+- Timewarp text is now limited to 2 decimals because of Timewarp To giving uneven values.
 # Keybinds
 
 ![image](https://github.com/user-attachments/assets/929cbb8e-c94c-4e21-a39a-f93af3ea3f41)
