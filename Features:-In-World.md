@@ -11,6 +11,7 @@
 
 ![image](https://github.com/user-attachments/assets/bef2e363-15cc-4265-8f33-26fb9d9a0dd5)
 - Clear debris menu is now populated with more options for what to remove.
+- Recoverable rockets selected in map view and the recover menu now show a mission log button.
 
 ![image](https://github.com/user-attachments/assets/6408dd80-eb8a-49d4-b41e-6a4ef7ca33ac)
 - Explosion particles/sound effects can be disabled to improve performance.
