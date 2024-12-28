@@ -11,9 +11,9 @@
 
 ![image](https://github.com/user-attachments/assets/bef2e363-15cc-4265-8f33-26fb9d9a0dd5)
 - Clear debris menu is now populated with more options for what to remove.
-- Recoverable rockets selected in map view and the recover menu now show a mission log button.
 
 ![image](https://github.com/user-attachments/assets/6408dd80-eb8a-49d4-b41e-6a4ef7ca33ac)
+- Recoverable rockets selected in map view and the recover menu now show a mission log button.
 - Explosion particles/sound effects can be disabled to improve performance.
 - A basic "hover mode" can be toggled to lock your TWR at 1.0.
 - Vanilla bug fix: Throttle fill bar is now actually accurate to the throttle percent you've set.
