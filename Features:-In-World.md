@@ -14,6 +14,8 @@
 
 ![image](https://github.com/user-attachments/assets/6408dd80-eb8a-49d4-b41e-6a4ef7ca33ac)
 - Recoverable rockets selected in map view and the recover menu now show a mission log button.
+
+![Screenshot from 2024-12-28 13-01-18](https://github.com/user-attachments/assets/92f1f6bb-c219-4c65-8c13-e8f37c13ed56)
 - Explosion particles/sound effects can be disabled to improve performance.
 - A basic "hover mode" can be toggled to lock your TWR at 1.0.
 - Vanilla bug fix: Throttle fill bar is now actually accurate to the throttle percent you've set.
